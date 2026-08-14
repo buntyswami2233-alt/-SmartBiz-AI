@@ -1,0 +1,17 @@
+flask==3.0.3
+flask-sqlalchemy==3.1.1
+flask-migrate==4.0.7
+flask-cors==4.0.1
+pymysql==1.1.1
+cryptography==42.0.8
+python-dotenv==1.0.1
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+xgboost>=2.0.0
+matplotlib>=3.7.0
+plotly==5.23.0
+reportlab==4.2.2
+Pillow==10.4.0
+python-dateutil==2.9.0
+gunicorn==22.0.0
